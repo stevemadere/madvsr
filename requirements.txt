@@ -1,0 +1,8 @@
+torch>=2.0.0
+torchvision>=0.15.0
+mmengine>=0.8.4
+mmcv>=2.0.0
+mmagic>=1.0.0
+opencv-python
+tqdm
+numpy
